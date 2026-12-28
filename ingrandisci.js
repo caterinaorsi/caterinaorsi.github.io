@@ -1,6 +1,7 @@
 // Un clic su un disegno lo apre grande. Si torna alla pagina con "Indietro", con la freccia del browser o con Esc.
 // Un altro clic sul disegno grande mostra i dettagli da vicino
-(() => {
+(async () => {
+  await window.lavoriPronti; // prima sito.js mette i lavori nella pagina
   const disegni = [...document.querySelectorAll("main img")];
   if (!disegni.length) return;
   const vista = document.createElement("dialog");

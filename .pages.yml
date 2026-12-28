@@ -1,0 +1,163 @@
+# Modulo di Pages CMS (https://app.pagescms.org) con cui Caterina aggiorna i lavori.
+# Non impostare settings.commit.identity: user, renderebbe pubblica la sua email.
+media:
+  - name: disegni
+    label: Disegni
+    input: disegni
+    output: /disegni
+    extensions: [jpg, jpeg, png, webp, gif]
+    rename: safe
+    maxsize: 8MB
+  - name: video
+    label: Video
+    input: video
+    output: /video
+    extensions: [mp4]
+    rename: safe
+    maxsize: 20MB
+  - name: testi
+    label: Testi in PDF
+    input: testi
+    output: /testi
+    extensions: [pdf]
+    rename: safe
+    maxsize: 8MB
+
+settings:
+  config: false
+
+components:
+  titolo:
+    label: Titolo
+    type: string
+    required: true
+  descrizione:
+    label: Descrizione
+    type: text
+    description: "Una riga: tecnica, anno, oppure l'autore originale se è una fan art."
+  immagine:
+    label: Disegno
+    type: image
+    description: "JPG, PNG o WEBP, massimo 8 MB. Se è una foto fatta col telefono, togli prima la posizione."
+    options:
+      media: disegni
+  video:
+    label: Video
+    type: file
+    description: "File MP4, massimo 20 MB."
+    options:
+      media: video
+  copertina:
+    label: Copertina del video
+    type: image
+    description: "L'immagine che si vede prima di premere play. Facoltativa."
+    options:
+      media: disegni
+
+content:
+  - name: illustrazioni
+    label: Illustrazioni
+    type: file
+    path: lavori/illustrazioni.json
+    operations: { create: false, delete: false }
+    list:
+      collapsible: { collapsed: true, summary: "{index}. {titolo}" }
+    fields:
+      - name: sezione
+        label: Sezione
+        type: select
+        required: true
+        options:
+          values:
+            - { value: digitali, label: Digitali }
+            - { value: tradizionali, label: Tradizionali }
+      - name: gruppo
+        label: Gruppo
+        type: string
+        description: "Il titoletto sotto cui va il disegno. Digitali: Fan art, Ritratti, Paesaggi e atmosfere, 3D. Tradizionali: Personaggi, Fan art, Studi e tecniche. Se scrivi un nome nuovo, si crea un gruppo nuovo."
+      - { name: titolo, component: titolo }
+      - { name: descrizione, component: descrizione }
+      - { name: immagine, component: immagine, required: true }
+
+  - name: progettazione
+    label: Progettazione
+    type: file
+    path: lavori/progettazione.json
+    operations: { create: false, delete: false }
+    list:
+      collapsible: { collapsed: true, summary: "{index}. {titolo}" }
+    fields:
+      - name: sezione
+        label: Sezione
+        type: select
+        required: true
+        options:
+          values:
+            - { value: sceneggiature, label: Sceneggiature e soggetti }
+            - { value: character-design, label: Turnaround e character design }
+            - { value: schizzi, label: Schizzi e bozzetti }
+      - { name: titolo, component: titolo }
+      - { name: descrizione, component: descrizione }
+      - { name: immagine, component: immagine }
+      - name: pdf
+        label: Testo in PDF
+        type: file
+        description: "Per un soggetto o una sceneggiatura: comparirà il collegamento \"Leggi il PDF\"."
+        options:
+          media: testi
+      - name: pagina
+        label: Pagina del sito
+        type: string
+        description: "Serve solo ai lavori che hanno una pagina tutta loro. Per un lavoro nuovo lascia vuoto."
+      - name: link
+        label: Testo del collegamento alla pagina
+        type: string
+        description: "Per un lavoro nuovo lascia vuoto."
+
+  - name: progetti
+    label: Progetti (video)
+    type: file
+    path: lavori/progetti.json
+    operations: { create: false, delete: false }
+    list:
+      collapsible: { collapsed: true, summary: "{index}. {titolo}" }
+    fields:
+      - name: gruppo
+        label: Gruppo
+        type: string
+        description: "Il titoletto sotto cui va il video: Time lapse, 3D. Se scrivi un nome nuovo, si crea un gruppo nuovo."
+      - { name: titolo, component: titolo }
+      - { name: descrizione, component: descrizione }
+      - { name: video, component: video, required: true }
+      - { name: copertina, component: copertina }
+
+  - name: nyxara
+    label: Nyxara
+    type: file
+    path: lavori/nyxara.json
+    operations: { create: false, delete: false }
+    list:
+      collapsible: { collapsed: true, summary: "{index}. {titolo}" }
+    fields:
+      - name: sezione
+        label: Sezione
+        type: select
+        required: true
+        options:
+          values:
+            - { value: nyxara-turnaround, label: Turnaround e character design }
+            - { value: nyxara-mondo, label: Il suo mondo }
+            - { value: nyxara-animazione, label: L'animazione }
+      - name: gruppo
+        label: Gruppo
+        type: string
+        description: "Solo per Il suo mondo: Il rifugio, L'amica, L'Accademia dei Regni. Nelle altre sezioni lascia vuoto."
+      - { name: titolo, component: titolo }
+      - { name: descrizione, component: descrizione }
+      - { name: immagine, component: immagine }
+      - { name: video, component: video }
+      - { name: copertina, component: copertina }
+      - name: largo
+        label: Disegno a tutta larghezza
+        type: boolean
+        description: "Accendilo per i disegni orizzontali molto larghi."
