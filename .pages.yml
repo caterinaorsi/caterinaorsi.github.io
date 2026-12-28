@@ -151,7 +151,7 @@ content:
       - name: gruppo
         label: Gruppo
         type: string
-        description: "Solo per Il suo mondo: Il rifugio, L'amica, L'Accademia dei Regni. Nelle altre sezioni lascia vuoto."
+        description: "Solo per Il suo mondo: Il rifugio, L'Accademia dei Regni. Nelle altre sezioni lascia vuoto."
       - { name: titolo, component: titolo }
       - { name: descrizione, component: descrizione }
       - { name: immagine, component: immagine }
