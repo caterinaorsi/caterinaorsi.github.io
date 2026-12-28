@@ -23,7 +23,7 @@ window.lavoriPronti = (async file => {
     if (!r.ok) throw new Error(r.status);
     lavori = await r.json();
   } catch {
-    sezioni.forEach(box => box.append(el("p", "I lavori non si sono caricati. Prova a ricaricare la pagina.", "vuoto")));
+    sezioni.forEach(box => box.append(el("p", location.protocol === "file:" ? "Per vedere i lavori apri caterinaorsi.github.io" : "I lavori non si sono caricati. Prova a ricaricare la pagina.", "vuoto")));
     return;
   }
   for (const box of sezioni) {
@@ -48,4 +48,5 @@ window.lavoriPronti = (async file => {
     const y = scrollY;
     Promise.all([...document.images].map(i => i.complete || new Promise(r => { i.onload = i.onerror = r; }))).then(() => { if (scrollY === y) punto.scrollIntoView(); });
   }
-})(document.currentScript.dataset.lavori);
+// Se il browser ha in memoria una pagina di prima, senza data-lavori, il file si ricava dal nome della pagina
+})(document.currentScript.dataset.lavori || "lavori/" + location.pathname.split("/").pop().replace(".html", "") + ".json");
