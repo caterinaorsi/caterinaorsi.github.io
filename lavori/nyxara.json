@@ -1,0 +1,67 @@
+[
+  {
+    "sezione": "nyxara-turnaround",
+    "titolo": "Nyxara da tutti i lati",
+    "descrizione": "Turnaround a matite colorate",
+    "immagine": "/disegni/nyxara-turnaround.webp",
+    "largo": true
+  },
+  {
+    "sezione": "nyxara-turnaround",
+    "titolo": "Tre pose",
+    "descrizione": "Matite colorate",
+    "immagine": "/disegni/nyxara-pose.webp",
+    "largo": true
+  },
+  {
+    "sezione": "nyxara-mondo",
+    "gruppo": "Il rifugio",
+    "titolo": "Il rifugio di Nyxara",
+    "descrizione": "Pittura digitale",
+    "immagine": "/disegni/nyxara-bosco.webp",
+    "largo": true
+  },
+  {
+    "sezione": "nyxara-mondo",
+    "gruppo": "Il rifugio",
+    "titolo": "Il rifugio di Nyxara: come nasce",
+    "descrizione": "Time lapse, dallo schizzo al colore",
+    "video": "/video/nyxara-bosco-timelapse.mp4",
+    "copertina": "/disegni/nyxara-bosco.webp"
+  },
+  {
+    "sezione": "nyxara-mondo",
+    "gruppo": "L'amica",
+    "titolo": "Aveline",
+    "descrizione": "Amica e rivale di Nyxara, viene dal regno di Verdantia. Bozzetto a matita",
+    "immagine": "/disegni/aveline.webp"
+  },
+  {
+    "sezione": "nyxara-mondo",
+    "gruppo": "L'Accademia dei Regni",
+    "titolo": "La facciata",
+    "descrizione": "Bozzetto a matita",
+    "immagine": "/disegni/accademia-facciata.webp"
+  },
+  {
+    "sezione": "nyxara-mondo",
+    "gruppo": "L'Accademia dei Regni",
+    "titolo": "La sala con le scale",
+    "descrizione": "Bozzetto a matita",
+    "immagine": "/disegni/accademia-sala.webp"
+  },
+  {
+    "sezione": "nyxara-animazione",
+    "titolo": "Nyxara torna al rifugio",
+    "descrizione": "Animatic",
+    "video": "/video/nyxara-animatic.mp4",
+    "copertina": "/disegni/copertina-nyxara-animatic.webp"
+  },
+  {
+    "sezione": "nyxara-animazione",
+    "titolo": "Nyxara davanti al suo rifugio",
+    "descrizione": "Animazione digitale",
+    "immagine": "/disegni/nyxara-animazione.webp",
+    "largo": true
+  }
+]

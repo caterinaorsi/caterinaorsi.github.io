@@ -1,0 +1,39 @@
+[
+  {
+    "sezione": "sceneggiature",
+    "titolo": "L'Accademia dei Regni",
+    "descrizione": "Soggetto per una serie fantasy. Nyxara, figlia dei sovrani di Tenebris, entra in una scuola di magia che teme il suo potere.",
+    "pagina": "accademia-dei-regni.html"
+  },
+  {
+    "sezione": "sceneggiature",
+    "titolo": "In arte: ELLE",
+    "descrizione": "Giselle, cantante emergente con il nome d'arte ELLE, viene trascinata dentro uno specchio.",
+    "pagina": "in-arte-elle.html"
+  },
+  {
+    "sezione": "character-design",
+    "titolo": "Nyxara Duskmantle",
+    "descrizione": "Turnaround in sei viste e tre pose, a matite colorate.",
+    "pagina": "nyxara.html#turnaround",
+    "link": "Guarda il turnaround"
+  },
+  {
+    "sezione": "schizzi",
+    "titolo": "Volto con le foglie e ragazza con l'ombrello",
+    "descrizione": "Studi a matita",
+    "immagine": "/disegni/schizzo-volto-ombrello.webp"
+  },
+  {
+    "sezione": "schizzi",
+    "titolo": "Ragazza di profilo",
+    "descrizione": "Giugno 2025",
+    "immagine": "/disegni/schizzo-profilo.webp"
+  },
+  {
+    "sezione": "schizzi",
+    "titolo": "Hatsune Miku",
+    "descrizione": "Giugno 2025. Fan art, personaggio di Crypton Future Media disegnato da KEI",
+    "immagine": "/disegni/schizzo-miku.webp"
+  }
+]

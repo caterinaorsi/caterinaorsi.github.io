@@ -1,0 +1,51 @@
+[
+  {
+    "gruppo": "Time lapse",
+    "titolo": "Sdentato",
+    "descrizione": "Time lapse della pittura digitale. Fan art da Dragon Trainer (DreamWorks), dai libri di Cressida Cowell",
+    "video": "/video/sdentato-timelapse.mp4",
+    "copertina": "/disegni/copertina-sdentato.webp"
+  },
+  {
+    "gruppo": "Time lapse",
+    "titolo": "Vox e Alastor",
+    "descrizione": "Time lapse della pittura digitale. Fan art da Hazbin Hotel, serie di Vivienne Medrano",
+    "video": "/video/vox-alastor-timelapse.mp4",
+    "copertina": "/disegni/copertina-vox-alastor.webp"
+  },
+  {
+    "gruppo": "Time lapse",
+    "titolo": "Jack Skellington",
+    "descrizione": "Time lapse della pittura digitale. Fan art da Nightmare Before Christmas di Henry Selick, personaggio di Tim Burton",
+    "video": "/video/jack-skellington-timelapse.mp4",
+    "copertina": "/disegni/copertina-jack-skellington.webp"
+  },
+  {
+    "gruppo": "Time lapse",
+    "titolo": "Venom",
+    "descrizione": "Time lapse della pittura digitale. Fan art, personaggio Marvel di David Michelinie e Todd McFarlane, da un'immagine di riferimento",
+    "video": "/video/venom-timelapse.mp4",
+    "copertina": "/disegni/copertina-venom.webp"
+  },
+  {
+    "gruppo": "Time lapse",
+    "titolo": "Goku",
+    "descrizione": "Time lapse della pittura digitale. Fan art da Dragon Ball di Akira Toriyama, da un'immagine di riferimento",
+    "video": "/video/goku-timelapse.mp4",
+    "copertina": "/disegni/copertina-goku.webp"
+  },
+  {
+    "gruppo": "Time lapse",
+    "titolo": "Ragazza con i codini",
+    "descrizione": "Time lapse della pittura digitale, dallo schizzo al colore",
+    "video": "/video/ragazza-codini-timelapse.mp4",
+    "copertina": "/disegni/copertina-ragazza-codini.webp"
+  },
+  {
+    "gruppo": "3D",
+    "titolo": "Stagno: la progettazione",
+    "descrizione": "Dal modello 3D all'immagine finale, in Blender",
+    "video": "/video/stagno-progettazione.mp4",
+    "copertina": "/disegni/stagno.webp"
+  }
+]
